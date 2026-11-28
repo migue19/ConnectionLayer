@@ -3,6 +3,16 @@ Una simple capa de conexión para realizar peticiones HTTP en Swift.
 
 # Instalación
 
+## Swift Package Manager
+En Xcode: **File → Add Package Dependencies…** y usar `https://github.com/migue19/ConnectionLayer` desde la versión `1.1.0`.
+
+O en un `Package.swift`:
+```swift
+dependencies: [
+    .package(url: "https://github.com/migue19/ConnectionLayer", from: "1.1.0")
+]
+```
+
 ## Podfile
 Agregar el modulo en el Podfile
 ```ruby
